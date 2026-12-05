@@ -194,7 +194,7 @@ export const HeroSection: React.FC = () => {
                 className="text-[10px] sm:text-[11px] md:text-xs font-normal tracking-[0.28em] uppercase text-[#C4B29E]"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                FULL-STACK MOBILE ENGINEER <span className="text-[#8C6D4F] mx-1">•</span> PRODUCT DESIGNER <span className="text-[#8C6D4F] mx-1">•</span> AI-ENABLED BUILDER
+                FULL-STACK PRODUCT ENGINEER <span className="text-[#8C6D4F] mx-1">•</span> MOBILE &amp; WEB <span className="text-[#8C6D4F] mx-1">•</span> AI AGENTS
               </p>
             </motion.div>
 
@@ -205,9 +205,9 @@ export const HeroSection: React.FC = () => {
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
               <p>
-                I design in Figma, build the backend, and ship the client myself — turning ideas into iOS and hybrid apps that actually reach the App Store.
+                I take products from idea to launch: the data model, the backend, the native and cross-platform apps, and the AI agents on top.
                 <br />
-                From healthcare to fintech to fitness, I own the whole stack, not just one layer of it.
+                From events to business SaaS to fitness, I own the whole stack, not just one layer of it.
               </p>
             </motion.div>
 
@@ -267,7 +267,7 @@ export const HeroSection: React.FC = () => {
               className="text-[9.5px] font-medium tracking-[0.24em] uppercase text-[#E0D3C5] space-y-1 mb-3"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              <p>DESIGN IT. BUILD IT.</p>
+              <p>ARCHITECT IT. BUILD IT.</p>
               <p>SHIP IT.</p>
             </div>
 

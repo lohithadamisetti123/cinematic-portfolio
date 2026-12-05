@@ -14,16 +14,16 @@ const journey: RouteStop[] = [
   {
     id: '01',
     year: '2025 - PRESENT',
-    title: 'FOUNDER & CHIEF PRODUCT OFFICER',
+    title: 'CO-FOUNDER & CHIEF PRODUCT OFFICER',
     organization: 'UV APPS (REMOTE)',
-    description: 'Founded and led product, design, and full-stack engineering for a mobile product studio; took multiple apps from concept through App Store/Play Store launch using Flutter and Supabase.',
+    description: 'Co-founded and lead product, design, and full-stack engineering for a product studio: launched Party Companion and Re-wear (Flutter + Supabase), built the brand and marketing site (React, Vite, Tailwind), and run a one-open-source-app-a-month series starting with PeekPrompt for macOS.',
   },
   {
     id: '02',
     year: 'JUN 2022 - PRESENT',
     title: 'SENIOR iOS DEVELOPER',
     organization: 'DEVSINC (USA)',
-    description: 'Led iOS development across multiple client products (ExpoPass, HealHub, Maple HR), owning architecture, offline sync, and payments end-to-end.',
+    description: 'Lead engineer across enterprise client products (ExpoPass, MyTime Scheduler, Ascended, HealHub, Maple HR), owning architecture, offline sync, backend integration, payments and POS, and CI/CD end-to-end. Mentor junior engineers and run code reviews.',
   },
   {
     id: '03',

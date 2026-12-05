@@ -1,6 +1,6 @@
 # Amna Mubashar
 
-**Full-Stack Mobile Engineer | iOS • Flutter • Supabase • AI-Enabled Product Development**
+**Full-Stack Product Engineer | Mobile (iOS • Flutter • React Native) • Web • Backend • AI Agents**
 
 Lahore, Pakistan — Open to Remote
 [LinkedIn](https://linkedin.com/in/amna-mubashar) • [GitHub](https://github.com/Amna29Mubashar) • amnamubashar29@gmail.com

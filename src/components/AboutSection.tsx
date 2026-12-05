@@ -134,7 +134,7 @@ export const AboutSection: React.FC = () => {
               className="text-xs sm:text-sm md:text-[14.5px] font-light text-[#B3A497] leading-[1.85] tracking-wide mb-10 max-w-xl"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              I'm <span className="text-[#F3DBB3] font-medium">Amna Mubashar</span>, a full-stack mobile engineer and product founder with 5+ years shipping production apps across iOS (Swift, SwiftUI, UIKit) and hybrid development (Flutter, React Native), backed by Supabase/PostgreSQL. I've taken products from Figma concept through App Store release solo, and led technical delivery across client teams in healthcare, HR, and events.
+              I'm <span className="text-[#F3DBB3] font-medium">Amna Mubashar</span>, a full-stack product engineer and co-founder with 5+ years shipping production software: native iOS (Swift, SwiftUI, UIKit), cross-platform apps (Flutter, React Native), web (React, TypeScript), and the backends behind them (Supabase/PostgreSQL, Firebase). I build AI agents that call real tools and act on real data, I'm growing into data engineering, and I ship one open-source app every month. I've taken products from first sketch to App Store release solo, and led technical delivery for enterprise clients in events, business SaaS, healthcare and fitness.
             </motion.p>
 
             {/* Concise 4-Item Achievement Metrics Grid */}
