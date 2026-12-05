@@ -5,107 +5,118 @@ import ScrollStack, { ScrollStackItem } from './ScrollStack';
 interface Project {
   number: string;
   title: string;
+  group: 'CLIENT PROJECT' | 'PERSONAL PROJECT';
   category: string;
+  badges?: string[];
   description: string;
-  githubUrl: string;
+  link?: string;
+  linkLabel?: string;
+  note?: string;
   tech: string[];
   metrics: { label: string; value: string }[];
 }
 
 const projects: Project[] = [
+  // ---------- CLIENT PROJECTS (built at Devsinc) ----------
   {
     number: '01',
-    title: 'PolicyGuard AI',
-    category: 'AI / LEGAL-TECH PLATFORM',
+    title: 'Expo Pass',
+    group: 'CLIENT PROJECT',
+    category: 'EVENTS PLATFORM / iOS · iPadOS · visionOS',
+    badges: ['LIVE'],
     description:
-      'AI-powered platform engineered for automated privacy policy analysis and legal contract auditing across web, desktop, and mobile. Implements NLP extraction, real-time risk alert detection, and generative risk score intelligence.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
-    tech: [
-      'React.js',
-      'React Native',
-      'Electron.js',
-      'Node.js',
-      'Express.js',
-      'MongoDB Atlas',
-      'OpenAI API',
-      'Prompt Eng',
-      'NLP',
-      'Docker',
-      'JWT',
-    ],
+      'Event app used at international conferences and expos with tens of thousands of attendees: agendas, sessions, speakers, exhibitors, attendee networking, venue maps, personal schedules, downloadable materials, organiser alerts and Apple Wallet passes. Designed a Realm-based persistence and sync system with Operation Queues for background sync and local-first UI; migrated networking to a custom URLSession/Codable layer; built QR check-in and badge generation.',
+    link: 'https://apps.apple.com/us/app/expo-pass/id921625648',
+    linkLabel: 'VIEW ON APP STORE',
+    tech: ['Swift', 'Realm', 'URLSession', 'Codable', 'Apple Wallet', 'Stripe SDK', 'AWS Amplify', 'Firebase'],
     metrics: [
-      { label: 'PLATFORMS', value: 'Web, Mobile, Desktop' },
-      { label: 'ENGINE', value: 'OpenAI NLP / GPT' },
-      { label: 'PIPELINE', value: 'Automated Scoring' },
+      { label: 'SCALE', value: '10,000s of Attendees' },
+      { label: 'ARCHITECTURE', value: 'Offline-First Sync' },
+      { label: 'CHECK-IN', value: 'QR + Badge Generation' },
     ],
   },
   {
     number: '02',
-    title: 'Software Release Risk Heatmap',
-    category: 'MACHINE LEARNING / DEV PLATFORM',
+    title: 'MyTime Scheduler',
+    group: 'CLIENT PROJECT',
+    category: 'BUSINESS SaaS / iOS · iPadOS',
+    badges: ['LIVE'],
     description:
-      'Full-stack predictive release management platform utilizing Machine Learning. Implements a trained Random Forest classifier to categorize release stability from Low to Critical risk, rendered over a live interactive team heatmap.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
-    tech: [
-      'React.js',
-      'TypeScript',
-      'Python',
-      'FastAPI',
-      'scikit-learn',
-      'PostgreSQL',
-      'Tailwind CSS',
-      'REST APIs',
-      'JWT',
-    ],
+      'All-in-one platform for service businesses: scheduling and calendar, client CRM, point of sale and inventory, in-app messaging, analytics, automated marketing and a booking marketplace. Worked on a long-running Objective-C and Swift codebase, building complex offline and cache systems, custom booking variation features, and Stripe Terminal card-reader payments at the point of sale.',
+    link: 'https://apps.apple.com/us/app/mytime-scheduler/id982024232',
+    linkLabel: 'VIEW ON APP STORE',
+    tech: ['Objective-C', 'Swift', 'Stripe Terminal', 'POS', 'Offline Cache'],
     metrics: [
-      { label: 'MODEL', value: 'Random Forest' },
-      { label: 'ACCURACY', value: 'High Precision' },
-      { label: 'DASHBOARD', value: 'Live Risk Heatmap' },
+      { label: 'PRODUCT', value: '7 Business Tools in One App' },
+      { label: 'PAYMENTS', value: 'Card Reader + POS' },
+      { label: 'CODEBASE', value: 'Obj-C ↔ Swift' },
     ],
   },
   {
     number: '03',
-    title: 'Multi-Tenant SaaS Platform',
-    category: 'CLOUD / DISTRIBUTED SYSTEM',
+    title: 'Ascended: Fitness RPG',
+    group: 'CLIENT PROJECT',
+    category: 'FITNESS GAME / iOS',
+    badges: ['LIVE'],
     description:
-      'Enterprise-grade multi-tenant platform built for unified management of teams, projects, and execution lifecycles. Architected with strict tenant data isolation, granular Role-Based Access Control (RBAC), and containerized deployments.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
-    tech: [
-      'Node.js',
-      'Express.js',
-      'PostgreSQL',
-      'React',
-      'Docker',
-      'JWT',
-      'RBAC',
-      'REST APIs',
-    ],
+      'Kickstarter-backed (196% funded) RPG where real workouts level up your hero: custom hero creation, story-driven missions, Hero Paths shaped by your training habits, leaderboards, faction houses, group missions and a social feed, with Apple Health-synced training and subscription access.',
+    link: 'https://apps.apple.com/us/app/ascended-fitness-rpg/id6755092670',
+    linkLabel: 'VIEW ON APP STORE',
+    tech: ['Swift', 'SwiftUI', 'Apple HealthKit', 'RevenueCat', 'MapKit'],
     metrics: [
-      { label: 'ARCHITECTURE', value: 'Multi-Tenant' },
-      { label: 'SECURITY', value: 'RBAC Isolation' },
-      { label: 'CONTAINERS', value: 'Docker Compose' },
+      { label: 'DESIGN', value: 'Full Game Design & Development' },
+      { label: 'INTEGRATION', value: 'Apple HealthKit Sync' },
+      { label: 'FUNDING', value: '196% on Kickstarter' },
+    ],
+  },
+  // ---------- PERSONAL PROJECTS (designed, built and launched by me) ----------
+  {
+    number: '04',
+    title: 'Party Companion',
+    group: 'PERSONAL PROJECT',
+    category: 'SOCIAL / PARTY GAMES APP',
+    badges: ['LAUNCHED'],
+    description:
+      'A party games and tools app with six built-in games (Pictionary, Dumb Charades, Never Have I Ever, Would You Rather, Truth or Dare, Heads Up) plus a dice roller, timer, coin flip, and a smart team generator that parses an uploaded PDF or Excel file of names to auto-split teams. Designed and built end-to-end as Co-founder/CPO of UV Apps.',
+    link: 'https://apps.apple.com/us/app/party-companion/id6756276508',
+    linkLabel: 'VIEW ON APP STORE',
+    tech: ['Flutter', 'Supabase', 'Lottie', '3D Animations', 'PDF/Excel Parsing'],
+    metrics: [
+      { label: 'GAMES', value: '6 Built-In Games' },
+      { label: 'TEAMS', value: 'PDF/Excel-Driven Generation' },
+      { label: 'UI', value: 'Lottie + 3D Animated' },
     ],
   },
   {
-    number: '04',
-    title: 'Payment Gateway with Hosted Checkout',
-    category: 'FINTECH / PAYMENT SYSTEMS',
+    number: '05',
+    title: 'Re-wear',
+    group: 'PERSONAL PROJECT',
+    category: 'P2P RESALE & RENTAL MARKETPLACE',
+    badges: ['LAUNCHED'],
     description:
-      'End-to-end hosted payment gateway infrastructure supporting seamless merchant order generation, multi-currency processing, and secure consumer checkout via UPI and Cards with webhook transaction verification.',
-    githubUrl: 'https://github.com/lohithadamisetti123',
-    tech: [
-      'Node.js',
-      'Spring Boot',
-      'PostgreSQL',
-      'React',
-      'Docker',
-      'REST APIs',
-      'UPI / Card Integrations',
-    ],
+      'Users list clothing, jewelry, and shoes to sell or rent. Architected a conflict-safe booking system using PostgreSQL date-range exclusion constraints to guarantee zero double-bookings under concurrent requests, plus an append-only financial ledger for payments, deposits, and payouts.',
+    tech: ['Flutter', 'Supabase', 'PostgreSQL'],
     metrics: [
-      { label: 'PROTOCOLS', value: 'UPI & Cards' },
-      { label: 'BACKEND', value: 'Spring Boot + Node' },
-      { label: 'DATABASE', value: 'ACID PostgreSQL' },
+      { label: 'BOOKING', value: 'Zero Double-Booking Guarantee' },
+      { label: 'LEDGER', value: 'Append-Only Financial Records' },
+      { label: 'STUDIO', value: 'Built at UV Apps' },
+    ],
+  },
+  {
+    number: '06',
+    title: 'PeekPrompt',
+    group: 'PERSONAL PROJECT',
+    category: 'macOS APP',
+    badges: ['LAUNCHED', 'OPEN SOURCE'],
+    description:
+      'A teleprompter that sits in the MacBook notch right under the camera, so you keep eye contact while you read. Hidden from screen recordings, with classic and voice-activated scrolling and a voice-reactive glowing border. The first app in my one-open-source-app-a-month series: the free core is public on GitHub.',
+    link: 'https://github.com/Amna29Mubashar/PeekPrompt',
+    linkLabel: 'VIEW CODE ON GITHUB',
+    tech: ['Swift', 'SwiftUI', 'macOS', 'Voice-Reactive UI', 'Open Source'],
+    metrics: [
+      { label: 'PLACEMENT', value: 'Under the Notch' },
+      { label: 'SCROLLING', value: 'Classic + Voice-Activated' },
+      { label: 'MODEL', value: 'Open Core' },
     ],
   },
 ];
@@ -163,7 +174,7 @@ export const ProjectsSection: React.FC = () => {
             className="text-xs sm:text-sm font-light text-[#A8988B] max-w-sm mt-4 md:mt-0 leading-relaxed"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            Scroll down to unfold the system architecture cards. Each platform was built to solve complex operational challenges.
+            Enterprise platforms I built for clients at Devsinc, and my own products I took from idea to launch. I also ship one open-source app every month on GitHub.
           </p>
         </motion.div>
 
@@ -205,14 +216,34 @@ export const ProjectsSection: React.FC = () => {
                   {/* Left Column (7 Cols) */}
                   <div className="lg:col-span-7 flex flex-col justify-between">
                     <div>
-                      <div className="flex items-center space-x-3 mb-4">
+                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-4">
                         <span className="text-xs font-mono font-bold text-[#D4AF37]">
                           {project.number} //
                         </span>
+                        <span className="text-[10.5px] font-mono tracking-[0.25em] uppercase text-[#D4AF37]/80">
+                          {project.group}
+                        </span>
                         <span className="text-[10.5px] font-mono tracking-[0.25em] uppercase text-[#A8988B]">
-                          {project.category}
+                          · {project.category}
                         </span>
                       </div>
+                      {project.badges && project.badges.length > 0 && (
+                        <div className="flex flex-wrap gap-2 mb-4">
+                          {project.badges.map((b) => (
+                            <span
+                              key={b}
+                              className={`px-2.5 py-1 text-[10px] font-semibold tracking-[0.2em] uppercase rounded-sm ${
+                                b === 'OPEN SOURCE'
+                                  ? 'border border-[#D4AF37]/70 text-[#F3DBB3]'
+                                  : 'bg-[#D4AF37] text-black'
+                              }`}
+                              style={{ fontFamily: "'Montserrat', sans-serif" }}
+                            >
+                              {b}
+                            </span>
+                          ))}
+                        </div>
+                      )}
 
                       <h3
                         className="text-4xl sm:text-5xl lg:text-6xl font-normal tracking-tight text-white mb-4 group-hover:text-[#F7E7C4] transition-colors uppercase leading-[0.9]"
@@ -264,16 +295,25 @@ export const ProjectsSection: React.FC = () => {
                       ))}
                     </div>
 
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center space-x-3 px-6 py-3.5 border border-[#8C6D4F] bg-[#16120E] hover:border-[#D4AF37] hover:bg-[#D4AF37] text-[#EAD8C7] hover:text-black text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300 shadow-[0_0_20px_rgba(212,175,55,0.1)]"
-                      style={{ fontFamily: "'Montserrat', sans-serif" }}
-                    >
-                      <span>VIEW ON GITHUB</span>
-                      <span className="text-xs">↗</span>
-                    </a>
+                    {project.link ? (
+                      <a
+                        href={project.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center justify-center space-x-3 px-6 py-3.5 border border-[#8C6D4F] bg-[#16120E] hover:border-[#D4AF37] hover:bg-[#D4AF37] text-[#EAD8C7] hover:text-black text-[11px] font-medium tracking-[0.24em] uppercase transition-all duration-300 shadow-[0_0_20px_rgba(212,175,55,0.1)]"
+                        style={{ fontFamily: "'Montserrat', sans-serif" }}
+                      >
+                        <span>{project.linkLabel ?? 'VIEW PROJECT'}</span>
+                        <span className="text-xs">↗</span>
+                      </a>
+                    ) : project.note ? (
+                      <div
+                        className="inline-flex items-center justify-center px-6 py-3.5 border border-[#8C6D4F]/30 text-[#8C6D4F] text-[11px] font-medium tracking-[0.24em] uppercase"
+                        style={{ fontFamily: "'Montserrat', sans-serif" }}
+                      >
+                        <span>{project.note}</span>
+                      </div>
+                    ) : null}
                   </div>
 
                 </div>
